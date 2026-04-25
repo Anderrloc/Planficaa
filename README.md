@@ -1,0 +1,2 @@
+# Planficaa
+Create plan
